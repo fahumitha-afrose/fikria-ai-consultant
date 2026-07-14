@@ -1,0 +1,72 @@
+[
+  {
+    "category": "Artificial Intelligence",
+    "services": [
+      "AI Chatbot Development",
+      "AI Business Assistants",
+      "AI Customer Support Systems",
+      "AI Model Development",
+      "AI Automation",
+      "AI Consulting",
+      "Prompt Engineering",
+      "Custom AI Applications"
+    ]
+  },
+  {
+    "category": "Website Development",
+    "services": [
+      "Business Websites",
+      "Portfolio Websites",
+      "Landing Pages",
+      "Company Websites",
+      "Responsive Websites",
+      "Website Redesign",
+      "Website Maintenance",
+      "Performance Optimization"
+    ]
+  },
+  {
+    "category": "Branding & Creative Design",
+    "services": [
+      "Logo Design",
+      "Brand Identity",
+      "Graphic Design",
+      "Social Media Design",
+      "Marketing Materials",
+      "Brand Guidelines"
+    ]
+  },
+  {
+    "category": "Content & Video Production",
+    "services": [
+      "Content Creation",
+      "Promotional Videos",
+      "Corporate Videos",
+      "Product Videos",
+      "Motion Graphics",
+      "Video Editing",
+      "Social Media Content"
+    ]
+  },
+  {
+    "category": "Digital Growth",
+    "services": [
+      "SEO",
+      "Website Optimization",
+      "Google Business Profile",
+      "Digital Consulting",
+      "Business Strategy"
+    ]
+  },
+  {
+    "category": "Data Analytics & Business Intelligence",
+    "services": [
+      "Business Analytics",
+      "Interactive Dashboards",
+      "Data Visualization",
+      "Power BI Dashboards",
+      "Business Reports",
+      "KPI Monitoring"
+    ]
+  }
+]
